@@ -7,18 +7,6 @@
   <strong>Concordia University | Montréal, Québec, Canada</strong>
 </p>
 
-<p align="center">
-  <a href="https://turbulencelab.encs.concordia.ca/">
-    <img src="https://img.shields.io/badge/Laboratory-Website-912338?style=flat-square" alt="Laboratory Website">
-  </a>
-  <a href="https://www.concordia.ca/">
-    <img src="https://img.shields.io/badge/Concordia-University-B2A16B?style=flat-square" alt="Concordia University">
-  </a>
-  <a href="https://github.com/orgs/CTRL-OpenLab/repositories">
-    <img src="https://img.shields.io/badge/Research-Repositories-24292e?style=flat-square&logo=github" alt="Research Repositories">
-  </a>
-</p>
-
 ---
 
 ## About Us
@@ -100,13 +88,11 @@ investigate complex fluid flow phenomena:
 - Scientific and Physics-Informed Machine Learning
 - High-Performance Computing (HPC)
 
-## Open Research & Software
+## Research Software
 
-**CTRL-OpenLab** is the official GitHub organization of 
-the Concordia Turbulence Research Laboratory, providing 
-a collaborative platform for sharing research software, 
+This GitHub organization hosts research software, 
 scientific computing tools, numerical implementations, 
-and supporting research resources.
+and supporting resources developed within CTRL.
 
 Our repositories aim to support:
 
@@ -117,18 +103,9 @@ Our repositories aim to support:
 - Scientific visualization and automated workflows.
 - Reproducible research and scientific collaboration.
 
-Through CTRL-OpenLab, we aim to promote open science, 
-facilitate knowledge exchange, and contribute to the 
-broader fluid dynamics and scientific computing 
+We aim to facilitate knowledge exchange and contribute 
+to the broader fluid dynamics and scientific computing 
 communities.
-
-Explore our [research repositories](https://github.com/orgs/CTRL-OpenLab/repositories).
-
-## Publications & Research Projects
-
-Visit our [laboratory website](https://turbulencelab.encs.concordia.ca/) 
-to explore our research publications, ongoing projects, 
-and laboratory members.
 
 ## Affiliation
 
